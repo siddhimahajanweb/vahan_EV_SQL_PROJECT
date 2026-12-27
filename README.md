@@ -61,8 +61,8 @@ This analysis can help:
 
 ## 📸 Project Screenshots
 
-### State-wise EV Adoption
-![State Analysis](map.png)
+### SQL Query Execution
+![SQL Queries](Screenshot 2026-12-28 003930.png)
 
 ### EV Registration Trends
 ![EV Trends](linechart.png)
