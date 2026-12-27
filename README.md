@@ -65,7 +65,7 @@ This analysis can help:
 ![SQL Queries](query.png)
 
 ### EV Registration Trends
-![EV Trends](linechart.png)
+[EV Trends](linechart.png)
 ## 👩‍💻 Author
 
 **Siddhi Balaji Mahajan**
