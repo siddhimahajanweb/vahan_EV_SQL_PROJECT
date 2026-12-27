@@ -62,7 +62,7 @@ This analysis can help:
 ## 📸 Project Screenshots
 
 ### SQL Query Execution
-![SQL Queries](Screenshot 2026-12-28 003930.png)
+![SQL Queries](query.png)
 
 ### EV Registration Trends
 ![EV Trends](linechart.png)
