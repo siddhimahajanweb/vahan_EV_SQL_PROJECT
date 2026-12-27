@@ -61,8 +61,11 @@ This analysis can help:
 
 ## 📸 Project Screenshots
 
-Screenshots of SQL queries, analysis outputs and key findings will be added here.
+### State-wise EV Adoption
+![State Analysis](map.png)
 
+### EV Registration Trends
+![EV Trends](linechart.png)
 ## 👩‍💻 Author
 
 **Siddhi Balaji Mahajan**
